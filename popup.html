@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto Tab Sleep</title>
+  <link rel="stylesheet" href="theme.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body class="popup">
+  <main>
+    <header><span class="eyebrow">CHROME EXTENSION <span class="version"></span></span><h1>Auto Tab Sleep</h1><p id="summary">Checking your tabs…</p></header>
+    <section aria-labelledby="actions">
+      <h2 id="actions">Tab controls</h2>
+      <button id="current" class="primary" disabled>Sleep current tab</button>
+      <p id="reason" class="hint"></p>
+      <button id="others" disabled>Sleep all other eligible tabs</button>
+    </section>
+    <section aria-labelledby="sleeping">
+      <h2 id="sleeping">Sleeping tabs</h2>
+      <p id="empty" class="hint" hidden>No sleeping tabs.</p>
+      <ul id="asleep"></ul>
+    </section>
+    <p id="status" role="status"></p>
+    <button id="settings" class="quiet">Settings</button>
+  </main>
+</body>
+</html>
