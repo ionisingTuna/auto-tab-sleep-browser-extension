@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Put idle Chrome tabs to sleep without closing them. Free, local and built for Chrome.">
+  <meta name="theme-color" content="#101c27">
+  <title>Auto Tab Sleep | Free memory. Keep your tabs.</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="bar"><a class="brand" href="#top">◐ Auto Tab Sleep</a><a href="https://github.com/ionisingTuna/auto-tab-sleep-browser-extension">Source on GitHub</a></header>
+    <main id="top">
+      <section class="hero" aria-labelledby="title">
+        <div>
+          <p class="tag">CHROME EXTENSION · V0.1.0</p>
+          <h1 id="title">Free memory.<br>Keep your tabs.</h1>
+          <p class="intro">Put idle tabs to sleep without closing them. Wake one by selecting it, just as you normally would.</p>
+          <div class="actions"><a class="primary" href="https://github.com/ionisingTuna/auto-tab-sleep-browser-extension/archive/refs/heads/main.zip">Download for Chrome</a><a class="secondary" href="#install">Install instructions</a></div>
+          <small>Free. No account. Runs locally on Chrome 121+.</small>
+        </div>
+        <div class="shot"><img src="popup-preview.png" width="342" height="465" alt="Auto Tab Sleep popup showing the 30-minute idle timer, manual sleep actions and current sleep state."></div>
+      </section>
+      <section class="features" aria-label="Features">
+        <article><h2>Set your idle time</h2><p>Start with 30 minutes, choose a different timeout, or pause automatic sleep.</p></article>
+        <article><h2>Protect important tabs</h2><p>Pinned, audible and edited tabs stay awake. Add important sites to the keep-awake list.</p></article>
+        <article><h2>Wake with a click</h2><p>Open a sleeping tab from the popup or from Chrome's tab strip.</p></article>
+      </section>
+      <section class="demo" aria-labelledby="watch"><h2 id="watch">See it in 15 seconds</h2>
+        <video controls playsinline preload="metadata" poster="demo-poster.png" aria-label="Silent Auto Tab Sleep walkthrough. A transcript appears below.">
+          <source src="auto-tab-sleep-demo.mp4" type="video/mp4">
+          <a href="auto-tab-sleep-demo.mp4">Download the walkthrough video</a>
+        </video>
+        <details><summary>Video transcript</summary><p>The popup shows automatic sleep after 30 minutes and manual sleep controls. Settings let you choose the timeout and list sites to keep awake. The sleeping tab list includes a Wake button for each tab.</p></details>
+      </section>
+      <section class="install" id="install" aria-labelledby="installation"><div>
+        <p class="tag">GET STARTED</p><h2 id="installation">Install in Chrome</h2>
+        <ol><li>Download the source ZIP and extract it.</li><li>Open <code>chrome://extensions/</code> and enable <strong>Developer mode</strong>.</li><li>Choose <strong>Load unpacked</strong> and select the folder containing <code>manifest.json</code>.</li></ol>
+        <p>Reload tabs that were open before installation. The extension leaves pages alone when it cannot check them for edits.</p>
+        <p>This is a manual install, not a Chrome Web Store listing.</p>
+      </div><div class="shot"><img loading="lazy" src="settings-preview.png" width="720" height="680" alt="Settings for automatic sleep, idle minutes and sites to keep awake."></div></section>
+    </main>
+    <footer><p>Settings stay on your device. Chrome reloads discarded pages when you wake them.</p><a href="https://github.com/ionisingTuna/auto-tab-sleep-browser-extension">GitHub repository</a></footer>
+  </div>
+</body>
+</html>
