@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto Tab Sleep settings</title>
+  <link rel="stylesheet" href="theme.css">
+  <script type="module" src="options.js"></script>
+</head>
+<body class="options">
+  <main>
+    <header><span class="eyebrow">CHROME EXTENSION <span class="version"></span></span><h1>Auto Tab Sleep settings</h1><p>Free memory without closing your tabs.</p></header>
+    <form>
+      <section aria-labelledby="timing">
+        <h2 id="timing">Automatic sleep</h2>
+        <label class="check"><input type="checkbox" id="enabled"> Put inactive tabs to sleep automatically</label>
+        <label for="minutes">Idle time (minutes)</label>
+        <input type="number" id="minutes" min="1" max="1440" step="1" required>
+        <p class="hint">Checks run about once a minute. You can still put tabs to sleep manually when automatic sleep is off.</p>
+      </section>
+      <section aria-labelledby="exceptions">
+        <h2 id="exceptions">Keep awake</h2>
+        <label for="sites">Sites that should never sleep</label>
+        <textarea id="sites" rows="5" placeholder="example.org" spellcheck="false" aria-describedby="site-hint"></textarea>
+        <p id="site-hint" class="hint">One hostname per line. A hostname also covers its subdomains.</p>
+        <p class="hint">Pinned, audible and edited tabs are protected. So are pages the extension cannot check. These rules apply to manual sleep too.</p>
+      </section>
+      <button class="primary" disabled>Save settings</button>
+      <p id="status" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>
