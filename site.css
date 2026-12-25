@@ -1,0 +1,33 @@
+:root { color-scheme: dark; --base:#101c27; --panel:#1b2e3e; --text:#edf7fb; --muted:#b6c9d5; --edge:#4f6c7a; --accent:#95e1dc; --on-accent:#11272d; font: 18px/1.52 system-ui,sans-serif; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--base); color:var(--text); }
+a { color:var(--accent); text-underline-offset:.22em; }
+a:focus-visible,summary:focus-visible,video:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+.wrap { max-width:1120px; padding:0 26px; margin:auto; }
+.bar { display:flex; justify-content:space-between; gap:16px; align-items:center; min-height:72px; border-bottom:1px solid var(--edge); font-size:.87rem; }
+.brand { color:var(--text); font-weight:750; text-decoration:none; }
+.hero,.install { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.7fr); gap:44px; align-items:center; padding:50px 0; }
+.tag { color:var(--accent); font-weight:750; letter-spacing:.12em; font-size:.74rem; }
+h1,h2,p { margin:0; }
+h1 { font-size:clamp(2.7rem,5.5vw,4.35rem); line-height:1.03; letter-spacing:-.045em; margin:.14em 0; }
+h2 { font-size:1.35rem; line-height:1.2; }
+.intro { max-width:31ch; color:var(--muted); font-size:1.13rem; }
+.actions { display:flex; flex-wrap:wrap; gap:12px; margin:20px 0 8px; }
+.actions a { padding:10px 16px; border-radius:8px; border:1px solid var(--edge); font-weight:720; text-decoration:none; }
+.actions .primary { color:var(--on-accent); background:var(--accent); border-color:var(--accent); }
+small,article p,footer p,.install p,details p { color:var(--muted); }
+.shot { border:1px solid var(--edge); padding:16px; border-radius:22px; background:var(--panel); }
+.shot img { display:block; max-width:100%; height:auto; margin:auto; border-radius:9px; }
+.features { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+article { border-top:1px solid var(--edge); padding:20px 0; }
+article p,details p,.install p { margin-top:.55em; }
+.demo { padding:34px 0; }
+.demo h2 { margin-bottom:14px; }
+video { display:block; width:100%; border:1px solid var(--edge); border-radius:14px; background:var(--panel); }
+details { margin-top:10px; font-size:.88rem; }
+summary { cursor:pointer; }
+.install { border-top:1px solid var(--edge); padding-bottom:38px; }
+.install h2 { font-size:1.85rem; }
+code { font-size:.9em; color:var(--accent); overflow-wrap:anywhere; }
+footer { padding:22px 0 36px; border-top:1px solid var(--edge); font-size:.86rem; }
+@media(max-width:720px) { .hero,.install,.features { grid-template-columns:1fr; gap:18px; } .hero { padding:32px 0; } .wrap { padding:0 18px; } article { padding:14px 0; } }
